@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gabi — Artista multidisciplinar. Design, ilustração, animação e produtos.">
+    <meta name="keywords" content="artista, design, ilustração, animação, motion, produtos, portfólio">
+    <title>Gabi — Artista Multidisciplinar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="nav__logo">Gabi</a>
+
+            <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#hero" class="nav__link">Início</a></li>
+                <li><a href="#sobre" class="nav__link">Sobre</a></li>
+                <li><a href="#portfolio" class="nav__link">Portfólio</a></li>
+                <li><a href="#contato" class="nav__link">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ═══════════════════ HERO / LANDING ═══════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero__content container">
+            <p class="hero__greeting reveal">Olá, eu sou</p>
+            <h1 class="hero__name reveal reveal--delay-1">Gabi</h1>
+            <p class="hero__tagline reveal reveal--delay-2">Super Artista Mulherão da Porra</p>
+            <div class="hero__disciplines reveal reveal--delay-3">
+                <span>Design</span>
+                <span class="hero__dot"></span>
+                <span>Ilustração</span>
+                <span class="hero__dot"></span>
+                <span>Animação</span>
+                <span class="hero__dot"></span>
+                <span>Produtos</span>
+            </div>
+            <a href="#portfolio" class="hero__cta reveal reveal--delay-4">Ver portfólio</a>
+        </div>
+        <div class="hero__scroll-indicator">
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ SOBRE / BIOGRAFIA ═══════════════════ -->
+    <section class="sobre" id="sobre">
+        <div class="sobre__content container">
+            <div class="sobre__image-wrapper reveal">
+                <div class="sobre__image-placeholder" id="sobre-photo">
+                    <span>Foto</span>
+                </div>
+            </div>
+            <div class="sobre__text reveal">
+                <p class="section-label">Sobre mim</p>
+                <h2 class="sobre__title">Criando com<br><em>intenção e alma</em></h2>
+                <p class="sobre__bio">
+                    Sou uma artista multidisciplinar apaixonada por transformar ideias em experiências visuais.
+                    Trabalho na interseção entre design, ilustração, animação e produtos — sempre buscando
+                    contar histórias através de cada projeto.
+                </p>
+                <p class="sobre__bio">
+                    Com um olhar atento aos detalhes e um amor profundo pela experimentação,
+                    cada trabalho é uma oportunidade de explorar novas formas de expressão e conexão.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ PORTFÓLIO ═══════════════════ -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <p class="section-label reveal">Portfólio</p>
+            <h2 class="portfolio__title reveal">Trabalhos <em>selecionados</em></h2>
+
+            <!-- Tabs -->
+            <div class="tabs reveal" id="portfolio-tabs">
+                <button class="tabs__btn tabs__btn--active" data-tab="design">Design</button>
+                <button class="tabs__btn" data-tab="ilustracao">Ilustração</button>
+                <button class="tabs__btn" data-tab="animacao">Animação</button>
+                <button class="tabs__btn" data-tab="produtos">Produtos</button>
+            </div>
+
+            <!-- Tab Content: Design -->
+            <div class="tab-content tab-content--active" id="tab-design" data-tab-content="design">
+                <div class="portfolio__grid">
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #e8ddd3;">
+                            <span class="portfolio__card-label">Design 01</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Identidade Visual</h3>
+                        <p class="portfolio__card-desc">Branding & design de marca</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #d3dce8;">
+                            <span class="portfolio__card-label">Design 02</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Editorial</h3>
+                        <p class="portfolio__card-desc">Layout & tipografia</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #d8e8d3;">
+                            <span class="portfolio__card-label">Design 03</span>
+                        </div>
+                        <h3 class="portfolio__card-title">UI/UX</h3>
+                        <p class="portfolio__card-desc">Interfaces digitais</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Tab Content: Ilustração -->
+            <div class="tab-content" id="tab-ilustracao" data-tab-content="ilustracao">
+                <div class="portfolio__grid">
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #f0ddd5;">
+                            <span class="portfolio__card-label">Ilustração 01</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Aquarela Digital</h3>
+                        <p class="portfolio__card-desc">Ilustração artística</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #e5d5f0;">
+                            <span class="portfolio__card-label">Ilustração 02</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Retratos</h3>
+                        <p class="portfolio__card-desc">Desenho digital</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #d5e8f0;">
+                            <span class="portfolio__card-label">Ilustração 03</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Padrões</h3>
+                        <p class="portfolio__card-desc">Pattern design</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Tab Content: Animação -->
+            <div class="tab-content" id="tab-animacao" data-tab-content="animacao">
+                <div class="portfolio__grid">
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #f5e6d0;">
+                            <span class="portfolio__card-label">Motion 01</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Motion Graphics</h3>
+                        <p class="portfolio__card-desc">Animação para redes sociais</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #d0e6f5;">
+                            <span class="portfolio__card-label">Motion 02</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Personagens</h3>
+                        <p class="portfolio__card-desc">Character animation</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #e6d0f5;">
+                            <span class="portfolio__card-label">Motion 03</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Explainer</h3>
+                        <p class="portfolio__card-desc">Vídeos explicativos</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Tab Content: Produtos -->
+            <div class="tab-content" id="tab-produtos" data-tab-content="produtos">
+                <div class="portfolio__grid">
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #e8e0d3;">
+                            <span class="portfolio__card-label">Produto 01</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Prints & Posters</h3>
+                        <p class="portfolio__card-desc">Arte para decoração</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #d3e0e8;">
+                            <span class="portfolio__card-label">Produto 02</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Stickers</h3>
+                        <p class="portfolio__card-desc">Adesivos ilustrados</p>
+                    </article>
+                    <article class="portfolio__card">
+                        <div class="portfolio__card-image" style="background-color: #e0d3e8;">
+                            <span class="portfolio__card-label">Produto 03</span>
+                        </div>
+                        <h3 class="portfolio__card-title">Cadernos</h3>
+                        <p class="portfolio__card-desc">Papelaria artística</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER / CONTATO ═══════════════════ -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <p class="section-label reveal">Contato</p>
+            <h2 class="footer__title reveal">Vamos criar<br><em>juntos?</em></h2>
+            <a href="mailto:contato@gabi.art" class="footer__email reveal">gabibarbalho@gmail.com</a>
+            <div class="footer__social reveal">
+                <a href="#" class="footer__social-link" aria-label="Instagram">Instagram</a>
+                <a href="#" class="footer__social-link" aria-label="Behance">Behance</a>
+                <a href="#" class="footer__social-link" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+            <p class="footer__copy">&copy; 2026 Gabi. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
